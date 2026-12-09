@@ -1,0 +1,35 @@
+{
+  "name": "mexico-seal-bot",
+  "version": "1.0.0",
+  "description": "SEAL Mexico Unified AutoBot (Ireland & United Kingdom) - Automated appointment booking system",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node index.ts",
+    "dev": "ts-node-dev --respawn --transpile-only index.ts",
+    "build": "tsc",
+    "lint": "eslint . --ext .ts"
+  },
+  "keywords": [
+    "visa-bot",
+    "playwright",
+    "automation",
+    "appointment-booking",
+    "mexico",
+    "seal",
+    "ireland",
+    "uk"
+  ],
+  "author": "iqrouter",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  }
+}

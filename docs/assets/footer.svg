@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="SEAL Mexico Unified AutoBot — Mexico">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="50%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="100" rx="14" fill="url(#fbg)"/>
+  <rect x="48" y="18" width="1104" height="3" rx="1.5" fill="url(#fline)"/>
+  <text x="600" y="58" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#E2E8F0">SEAL Mexico Unified AutoBot — Mexico</text>
+  <text x="600" y="80" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#94A3B8">SoftwaresHug Official Automation Suite • TypeScript + Playwright</text>
+</svg>
